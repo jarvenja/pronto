@@ -3,7 +3,7 @@ Simplified and easy usable safety wrapper for proton-drive CLI
 ### Dependencies
 
 1) Linux based operating system
-2) Download binary from https://proton.me/support/drive-cli first and copy it into same directory
+2) Download binary from [https://proton.me/support/drive-cli](https://proton.me/download/drive/cli/index.html) first and copy it into same directory than the script file
 
 ### Executing the program
 
